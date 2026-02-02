@@ -28,6 +28,7 @@
 	</scm>
 	<properties>
 		<java.version>21</java.version>
+		<dl4j-master.version>1.0.0-M2.1</dl4j-master.version>
 	</properties>
 	<dependencies>
 		<dependency>
@@ -49,6 +50,21 @@
 			<artifactId>spring-boot-starter-test</artifactId>
 			<scope>test</scope>
 		</dependency>
+
+		<!-- DL4J NN 모델 라이브러리 -->
+		<dependency>
+			<groupId>org.deeplearning4j</groupId>
+			<artifactId>deeplearning4j-core</artifactId>
+			<version>${dl4j-master.version}</version>
+		</dependency>
+
+		<!-- ND4J CPU Backend (수치 연산 엔진) -->
+		<dependency>
+			<groupId>org.nd4j</groupId>
+			<artifactId>nd4j-native-platform</artifactId>
+			<version>${dl4j-master.version}</version>
+		</dependency>
+
 	</dependencies>
 
 	<build>
